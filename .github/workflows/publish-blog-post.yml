@@ -1,0 +1,85 @@
+name: Publish blog post
+
+# How it works
+# - A pull request that adds or changes a file in posts/ only gets checked (no secrets, nothing published).
+# - Merging that pull request into main publishes every new file in posts/ready/ to arief.pro
+#   and the blog server emails the newsletter subscribers.
+# - "Run workflow" on the Actions tab publishes one file by hand (for a retry).
+
+on:
+  pull_request:
+    paths:
+      - "posts/**"
+  push:
+    branches: [main]
+    paths:
+      - "posts/ready/**"
+  workflow_dispatch:
+    inputs:
+      post_file:
+        description: "Post file to publish, e.g. posts/ready/2026-12-11-my-post.json"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-blog-post
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Check the post files
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          files=$(git diff --name-only --diff-filter=AM "$BASE_SHA" "$HEAD_SHA" -- 'posts/ready/*.json')
+          node scripts/publish-post.mjs --dry-run $files
+
+  publish:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Pick the post files
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          INPUT_FILE: ${{ inputs.post_file }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            if ! printf '%s' "$INPUT_FILE" | grep -Eq '^posts/ready/[a-z0-9][a-z0-9-]*\.json$'; then
+              echo "post_file must look like posts/ready/2026-12-11-my-post.json"; exit 1
+            fi
+            files="$INPUT_FILE"
+          else
+            files=$(git diff --name-only --diff-filter=A "$BEFORE_SHA" "$AFTER_SHA" -- 'posts/ready/*.json')
+          fi
+          echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"
+      - name: Publish
+        if: steps.pick.outputs.files != ''
+        env:
+          BLOG_ADMIN_USERNAME: ${{ secrets.BLOG_ADMIN_USERNAME }}
+          BLOG_ADMIN_PASSWORD: ${{ secrets.BLOG_ADMIN_PASSWORD }}
+          BLOG_API_URL: ${{ vars.BLOG_API_URL }}
+          FILES: ${{ steps.pick.outputs.files }}
+        run: node scripts/publish-post.mjs $FILES

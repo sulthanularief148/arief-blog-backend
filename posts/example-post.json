@@ -1,0 +1,25 @@
+{
+  "title": "Example Post Title: A Clear Benefit for the Reader",
+  "description": "One or two sentences that tell the reader what they will learn and why it matters.",
+  "author": "Sulthanul Arief M",
+  "date": "2026-12-11",
+  "category": "Technology",
+  "images": [
+    "https://images.unsplash.com/photo-1677442136019-21780ecad995"
+  ],
+  "content": [
+    {
+      "subHeading": "Introduction: Why This Topic Matters",
+      "description": "A plain-text paragraph of about 50 to 75 words that sets up the topic for the reader.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
+    },
+    {
+      "subHeading": "Step 1: The First Practical Idea",
+      "description": "Explain one idea with a concrete example the reader can try today."
+    },
+    {
+      "subHeading": "Conclusion: A Short Motivating Line",
+      "description": "Wrap up the main points and leave the reader with one action to take."
+    }
+  ]
+}
