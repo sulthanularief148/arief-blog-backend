@@ -1,5 +1,7 @@
 # Arief Blog — Backend API
 
+**Live:** API at [arief-blog-backend.vercel.app](https://arief-blog-backend.vercel.app)
+
 **REST API powering the blog on [arief.pro](https://arief.pro): posts, comments, newsletter subscriptions, an SEO sitemap and an AI "ask this blog" assistant. Built with Node.js, Express and MySQL, deployed as a Vercel serverless function.**
 
 ![Node.js](https://img.shields.io/badge/Node.js-Express%204-339933?logo=node.js&logoColor=white)
