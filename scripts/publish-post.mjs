@@ -34,9 +34,19 @@ function isHttpsUrl(value) {
   }
 }
 
-function hasMarkdown(text) {
-  // The site prints each section as plain text, so Markdown shows up as raw symbols.
-  return /\*\*|__|^\s*[-*]\s|^#{1,6}\s|```/m.test(text);
+// The site (arief.pro) renders a small, safe part of Markdown inside each section:
+// paragraphs (blank line), "- " bullets, "1. " numbered lists, "### " small headings,
+// "> " quotes, **bold**, *italic*, `code` and [links](https://...).
+// Anything else would show up as raw symbols on the page, so the check rejects it.
+function unsupportedFormatting(text) {
+  if (/```/.test(text)) return "code blocks (```) are not shown by the site";
+  if (/^\s*\|.*\|\s*$/m.test(text)) return "tables are not shown by the site; use a list instead";
+  if (/<\/?[a-z][^>]*>/i.test(text)) return "HTML tags are not allowed; use the supported Markdown instead";
+  if (/^\s*#\s/m.test(text)) return 'use "### " for a small heading inside a section (the section title is already the main heading)';
+  if (/^\s*#{5,}\s/m.test(text)) return 'use "### " for a small heading inside a section';
+  if (/__[^_]+__/.test(text)) return "use **bold** instead of __bold__";
+  if (/\[[^\]]+\]\((?!https:\/\/)[^)]*\)/.test(text)) return "links must start with https://";
+  return null;
 }
 
 export function validatePost(post) {
@@ -65,7 +75,10 @@ export function validatePost(post) {
       const where = `content[${i}]`;
       if (!isText(section?.subHeading)) errors.push(`${where}.subHeading: is missing.`);
       if (!isText(section?.description)) errors.push(`${where}.description: is missing.`);
-      else if (hasMarkdown(section.description)) errors.push(`${where}.description: plain text only, no Markdown.`);
+      else {
+        const problem = unsupportedFormatting(section.description);
+        if (problem) errors.push(`${where}.description: ${problem}.`);
+      }
       if (section?.image !== undefined && !isHttpsUrl(section.image)) errors.push(`${where}.image: must be an https URL.`);
     });
   }
