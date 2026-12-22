@@ -1,4 +1,5 @@
+# This server only holds the blog API. The pages people read are on arief.pro.
 User-agent: *
-Disallow:
+Disallow: /api/
 
-Sitemap: https://arief.pro/sitemap-blog.xml
+Sitemap: https://arief-blog-backend-phi.vercel.app/sitemap-blog.xml
