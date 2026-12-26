@@ -32,7 +32,14 @@ See `posts/example-post.json`. Fields:
 - `date`: `YYYY-MM-DD`.
 - `category`: `Technology`, `Education`, `Health`, `Lifestyle` or `Self-Improvement`.
 - `images`: list of https image URLs; the first is the cover.
-- `content`: list of sections, each `{ "subHeading", "description", "image" }`. Descriptions are plain text, because the site shows them without Markdown.
+- `content`: list of sections, each `{ "subHeading", "description", "image" }`. A description can use this small set of formatting, which arief.pro shows properly:
+  - a blank line (`\n\n`) starts a new paragraph
+  - lines starting with `- ` make a bullet list, `1. ` `2. ` a numbered list
+  - `### ` makes a small heading inside the section
+  - `> ` makes a quote (good for a Qur'an verse or hadith)
+  - `**bold**`, `*italic*`, `` `code` `` and `[link text](https://...)`
+
+  Code blocks, tables and HTML are rejected by the check, because the site can't show them.
 
 Check a file locally without publishing:
 
