@@ -1,0 +1,127 @@
+{
+  "title": "Future of Jobs Report 2027: Top Skills to Learn Before 2032 and How to Start",
+  "description": "The WEF Future of Jobs Report 2027 expects 217 million new jobs and 128 million lost by 2032. See which jobs are growing, which skills employers want most and a simple plan to start learning this week.",
+  "author": "Sulthanul Arief M",
+  "date": "2026-12-26",
+  "category": "Education",
+  "images": [
+    "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1260&q=80",
+    "https://images.unsplash.com/photo-1758691737584-a8f17fb34475?auto=format&fit=crop&w=1260&q=80"
+  ],
+  "tags": [
+    "Future of Jobs Report 2027",
+    "skills to learn in 2027",
+    "AI literacy",
+    "future of jobs",
+    "in-demand skills",
+    "career skills 2032",
+    "WEF jobs report India"
+  ],
+  "content": [
+    {
+      "subHeading": "Introduction: A New Jobs Map for 2027 to 2032",
+      "description": "In early December 2026 the World Economic Forum released its Future of Jobs Report 2027, one of the most watched studies on work. It tells you which jobs employers expect to grow, which will shrink and which skills they will pay for over the next five years. In this guide you will learn what the report really says, what it means for students, developers and working professionals, and how to start building the right skills this week.",
+      "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What Is the Future of Jobs Report 2027?",
+      "description": "This is the sixth edition of the report. It is built mainly on a survey of more than 1,500 employers who together employ over 24 million workers, across 28 industries and 55 economies. The employers share what they expect for 2027 to 2032. That makes it a view from the people who hire, not a guess from outside. Treat it as a strong signal, not a promise, because every number is an expectation.",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The Big Number: 89 Million Net New Jobs",
+      "description": "Employers expect about 217 million jobs to be created and about 128 million to be displaced by 2032. That leaves a net gain of 89 million jobs, roughly 6 percent of today's employment. So the headline is not that work is disappearing. The real story is that work is moving. Millions of people will need to shift from a shrinking role into a growing one, and skills decide who makes that move smoothly.",
+      "image": "https://images.unsplash.com/photo-1758691737584-a8f17fb34475?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "AI and Jobs: Closer to Balanced Than You Think",
+      "description": "Many people fear that AI will wipe out jobs. The report gives a calmer picture. Employers expect AI to create about 19 million jobs and displace about 18 million, a small positive overall. They also expect some form of AI in about 79 percent of roles by 2032, and productivity gains of at least 5 percent in 53 percent of roles. In most jobs, AI changes how you work more than whether you work.",
+      "image": "https://images.unsplash.com/photo-1680783954745-3249be59e527?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Assist or Replace: The Pattern Behind Growing and Declining Roles",
+      "description": "Here is an important detail. Growing roles are more often linked to AI that supports people, such as a nurse using AI notes or an engineer using AI to test designs. Nearly half of declining roles are linked to end-to-end automation, where the whole task can run without a person. A simple test for your own job is to ask: does AI help me do this, or can it do all of it without me?",
+      "image": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Where the Biggest Job Gains Are",
+      "description": "The largest gains in numbers are not in offices. Employers expect about 12 million more agricultural workers, about 10 million more construction trades workers and about 8 million more nurses, around 30 million jobs together. Growing populations, building needs and healthcare keep these roles in demand. If you work in farming, building or care, learning to use digital tools and AI in your field can make you even more valuable.",
+      "image": "https://images.unsplash.com/photo-1765896387387-0538bc9f997e?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The Fastest-Growing Roles in Tech and Energy",
+      "description": "By growth rate, the fastest-rising roles include AI and machine learning specialists, solar energy engineers and environmental engineers. They start from a smaller base, so the percentages are big even if the total number of jobs is smaller. The report expects energy and climate trends to add about 10 million net jobs. Tech and clean energy are two of the clearest long-term career bets in this edition.",
+      "image": "https://images.unsplash.com/photo-1668097613572-40b7c11c8727?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Jobs That Are Shrinking Fastest",
+      "description": "Cashiers face the largest expected fall, about 11 million fewer jobs. Stock-keeping clerks and administrative assistants each lose about 5 million. Telemarketers are also among the fastest-declining roles. Most of these jobs are full of repeatable steps that software can now handle. One worrying finding is that 44 percent of the roles closest to declining jobs are also expected to decline, so a small step sideways is often not enough.",
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What This Means for Web Developers and Software Testers",
+      "description": "This part surprised many people in tech. Web developers and software testers are among the fastest-declining digital roles, with expected falls of about 22 percent and 16 percent. Programming as a core skill also dropped, from 17 percent to 13 percent of employers, and 24 percent expect its use to fall. This does not mean coding is dead. It means writing routine code is no longer enough. Developers who design systems, solve business problems and guide AI coding tools stay in demand.",
+      "image": "https://images.unsplash.com/photo-1607706189992-eae578626c86?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Skill 1: AI Literacy Is Now the Top Core Skill",
+      "description": "AI literacy ranks first among core skills today, named by 53 percent of employers. Looking ahead, 82 percent expect it to grow in importance and only 5 percent expect it to fall. AI literacy means knowing what AI tools can and cannot do, writing clear instructions, checking the output for mistakes and using AI safely with private data. You do not need to be an engineer to have it.",
+      "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Skill 2: AI, Automation and Data Application",
+      "description": "The second skill goes one step further: using AI, automation and data to actually improve work. It is named by 52 percent of employers, and 80 percent expect it to grow. Both AI skills are also the hardest to hire for, cited by 33 percent of employers. For example, an accounts assistant who builds an automated report from a spreadsheet saves hours every week and becomes the person the team depends on.",
+      "image": "https://images.unsplash.com/photo-1758873269013-d914addd5d3b?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Skill 3: Cybersecurity and Technology Literacy",
+      "description": "As more work runs on cloud apps and AI tools, protecting data matters more. Cybersecurity and networks, along with general technology literacy, are among the skills employers expect to grow most. You can start with basics: strong passwords, two-step sign-in, spotting phishing messages and knowing what data should never be pasted into a public AI tool. These habits protect you and make you trustworthy at work.",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The Human Skills That Still Win",
+      "description": "Seven of the top 10 core skills are not technical at all. Employers value agility, flexibility and resilience, creative thinking, analytical thinking, leadership and collaboration. These are the skills AI finds hardest to copy. A person who can calm a worried client, explain a complex idea simply or lead a small team through change will stay valuable, whatever tools arrive next year.",
+      "image": "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Curiosity: The Skill That Opens New Careers",
+      "description": "The report finds that curiosity and lifelong learning, creative thinking and analytical thinking do the most to help people move from declining roles into growing ones. That matters because about six in ten paths into growing roles mean changing fields completely. Curious people read beyond their job, try new tools early and ask why things work. That habit turns a scary career change into a planned one.",
+      "image": "https://images.unsplash.com/photo-1673515334386-2b24073bb22f?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "India's View: Faster and Bigger Change",
+      "description": "Indian employers see change coming faster than the world average. According to news reports on the report's India findings, 82 percent of Indian employers name generative and agentic AI as a key trend, compared with 60 percent globally. AI literacy is a core skill for 72 percent of Indian employers, against 53 percent globally, and they expect disruption to about 28 percent of roles. AI and machine learning specialists and sales and account managers lead growth, while data entry clerks and administrative assistants decline most.",
+      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Degrees Matter Less, Proven Skills Matter More",
+      "description": "Only 23 percent of employers see university degrees among the most relevant ways to judge skills by 2032. At the same time, nearly half expect early-career talent to become more important. This is good news for freshers and self-learners. A small portfolio of real projects, short certificates and clear examples of problems you solved can speak louder than marks alone.",
+      "image": "https://images.unsplash.com/photo-1698047682091-782b1e5c6536?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The Training Gap: 64 in 100 Workers Need New Skills",
+      "description": "Employers expect that 64 of every 100 workers will need training by 2032, up from 59 in the last edition. Of those, 31 can be upskilled in their current role and 19 reskilled for a new role. But 14 are unlikely to get the training they need, up from 11. So do not wait for your company to train you. The people who learn on their own will move first.",
+      "image": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Your 5-Step Plan to Start This Week",
+      "description": "Step 1: Write down the tasks in your job that are repeatable and could be automated. Step 2: Pick one AI tool you can use daily, such as an AI chat assistant, and use it on a real task. Step 3: Take one free course, like Elements of AI or a Kaggle Learn micro-course. Step 4: Build one small project that saves time for you or your team. Step 5: Share what you built on LinkedIn or your portfolio.",
+      "image": "https://images.unsplash.com/photo-1758874573188-5d7380fa647a?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Common Mistake: Chasing Tools Instead of Problems",
+      "description": "Many learners collect AI tools like stamps and never finish anything. New tools appear every month, so a tool list goes old quickly. Start with a problem instead. For example, a shop owner who wants faster replies to customer messages will learn exactly the right AI and automation skills to solve it. Employers pay for solved problems, not for the number of apps you have tried.",
+      "image": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "How to Practise in 20 Minutes a Day",
+      "description": "You do not need hours. Spend 10 minutes using AI on one real task from your day, then 5 minutes checking its answer and fixing mistakes, then 5 minutes writing a short note about what worked. In one month you will have about 30 small lessons and a clear sense of where AI helps you. Small daily practice beats a weekend course you forget by Monday.",
+      "image": "https://images.unsplash.com/photo-1758874385393-3ef15b394a86?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Conclusion: Build Skills, Not Fear",
+      "description": "The Future of Jobs Report 2027 shows a world with more jobs, not fewer, but different ones. AI literacy, working with data and strong human skills will decide who grows with that change. You do not have to learn everything at once. Pick one skill from this guide, practise it a little every day and show your results. The best career move for 2027 starts with one small step this week.",
+      "image": "https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=1260&q=80"
+    }
+  ]
+}
