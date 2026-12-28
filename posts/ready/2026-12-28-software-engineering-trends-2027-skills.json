@@ -1,0 +1,128 @@
+{
+  "title": "Software Engineering Trends 2027: 6 Skills Every Developer in India Should Learn",
+  "description": "Gartner named six software engineering trends, from harness engineering and agent sandboxing to evals and local AI. Here is what each means and the hands-on skill developers in India should build first.",
+  "author": "Sulthanul Arief M",
+  "date": "2026-12-28",
+  "category": "Technology",
+  "images": [
+    "https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1260&q=80",
+    "https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=1260&q=80"
+  ],
+  "tags": [
+    "software engineering trends 2027",
+    "Gartner software engineering trends",
+    "harness engineering",
+    "agent sandboxing",
+    "eval-driven development",
+    "local AI",
+    "forward deployed engineer",
+    "developer skills India"
+  ],
+  "content": [
+    {
+      "subHeading": "Introduction: The Coding Agent Is Only the Start",
+      "description": "Most developers now use an AI coding assistant in some form. The harder question for 2027 is what comes after that. How do you make an agent follow your team's rules? How do you stop it breaking things? How do you prove an AI feature actually works? In this guide you will see the six software engineering trends Gartner named in November 2026, what each one means in simple words, and one hands-on skill you can start practising this week.",
+      "image": "https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Where Developers Stand at the End of 2026",
+      "description": "GitHub's Octoverse 2026 report says India had 32.0 million developers on GitHub in September 2026, second only to the United States with 38.3 million. GitHub projects India will reach 57.5 million by 2030. The same report says more than 40 percent of pull requests on GitHub now start with an agent's draft, up from 17 percent in March 2026. Agents are no longer an experiment. They are part of daily work, and that changes which skills matter.",
+      "image": "https://images.unsplash.com/photo-1603201667141-5a2d4c673378?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What Gartner Announced in Kochi",
+      "description": "On 18 November 2026, during its IT Symposium/Xpo in Kochi, research firm Gartner named its top strategic technology trends in software engineering for 2026 and beyond. Manjunath Bhat, Distinguished VP Analyst at Gartner, said AI is forcing engineering leaders to balance quick productivity gains with longer-term investment in operating models, skills and governance. Gartner grouped the six trends into two themes: AI in the software lifecycle, and the software lifecycle for AI. Let us go through them one by one.",
+      "image": "https://images.unsplash.com/photo-1603202662747-00e33e7d1468?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Trend 1: AI-Native Development Platforms",
+      "description": "These are platforms for building software with AI at the centre, from simple vibe-coding tools to AI coding agents that professional developers direct. Gartner predicts that by 2030, 40 percent of enterprise application portfolios will include custom applications built on such platforms, up from 2 percent in 2025. In simple words, a lot more software will be written by agents. Your value moves from typing every line to deciding what should be built and checking that it is right.",
+      "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Try This First: Direct the Agent, Do Not Just Accept It",
+      "description": "Pick one agent tool you already have, such as GitHub Copilot's coding agent, Cursor or Claude Code, and use it on small, clear tasks. Write the goal in two or three sentences, ask for tests first, then read every changed line before you merge. Keep a short note of where the agent went wrong. After two weeks you will know its weak spots, and you will be faster at reviewing AI code, which is the real skill companies are hiring for.",
+      "image": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Trend 2: Harness Engineering",
+      "description": "Harness engineering means setting up AI coding agents with the right context, coding standards and guardrails so they do tasks reliably. Think of it as onboarding a new teammate, except the teammate is an agent and the onboarding is written down. Gartner predicts that by 2028, organisations with AI coding harness infrastructure will have 60 percent fewer defects after deployment than those without it. A good harness turns a clever but careless agent into a dependable one.",
+      "image": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Try This First: Write an AGENTS.md File",
+      "description": "The easiest harness is one file. AGENTS.md is an open format, a plain Markdown file in your repository that tells coding agents how your project works. Its website says more than 60,000 open-source projects use it, and tools like Codex, Cursor, Gemini CLI and GitHub Copilot's coding agent read it. Add your build and test commands, code style, folder layout and the things an agent must never do. GitHub also noticed that new repositories with an agent setup file had eight times as many commits.",
+      "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Trend 3: Agent Sandboxing",
+      "description": "An AI coding agent can run commands, install packages and edit files. That is powerful, and also risky. Agent sandboxing means letting agents work inside isolated environments, so a mistake or a bad instruction cannot reach your real systems. Gartner predicts that by 2030, 70 percent of enterprises will sandbox their agentic development work before production, up from just 10 percent in 2026. Security teams will soon ask every developer where their agents run.",
+      "image": "https://images.unsplash.com/photo-1614064548237-096f735f344f?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Try This First: Give Your Agent a Safe Room",
+      "description": "Run your agent inside a container or a cloud development environment instead of directly on your main laptop. Keep production passwords, API keys and customer data out of that space. Limit which websites it can reach, and let it work on a separate branch that you review before merging. Then try to break your own setup: ask the agent to read a file it should not see and check that it fails. That simple test teaches more than any course.",
+      "image": "https://images.unsplash.com/photo-1768839720936-87ce3adf2d08?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Trend 4: Local AI",
+      "description": "Local AI means running AI models on an organisation's own infrastructure instead of depending mainly on a vendor's online API. Gartner says the usual reasons are data sovereignty, inference cost and speed. It predicts that by 2028, 60 percent of regulated enterprises will move AI workloads to local infrastructure. For Indian banks, hospitals and government projects, where data rules are tightening under the Digital Personal Data Protection Rules, knowing how to run a model in-house will be a real advantage.",
+      "image": "https://images.unsplash.com/photo-1564457461758-8ff96e439e83?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Try This First: Run a Model on Your Own Laptop",
+      "description": "Install Ollama, a free and open-source tool, and type ollama run with a small open model name, such as llama3.2. The first download needs internet; after that it runs offline, with no API key or bill. Real Python's guide suggests at least 8 GB of RAM, and 16 GB or more for bigger models. Now compare its answers with a cloud model on your own tasks. You will quickly learn what small local models can and cannot do.",
+      "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Trend 5: Eval-Driven Development",
+      "description": "Normal code has unit tests. AI features need evals, which are task-specific tests that score an AI app's answers against clear quality rules. Eval-driven development means writing these evals first and improving the prompt, model or agent until the scores are good, just like test-driven development. Gartner predicts that by 2028, 70 percent of software engineering teams will work this way, up from less than 20 percent in 2026. Judging an AI feature by feel will no longer be acceptable.",
+      "image": "https://images.unsplash.com/photo-1768055104910-8c8d213835fb?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Try This First: Build a Tiny Eval Set",
+      "description": "Take one AI feature you have built, even a simple chatbot. Collect 20 to 30 real questions users might ask and write what a good answer must include or must avoid. Run them with promptfoo, an open-source tool that works from the command line or inside your CI pipeline and scores outputs automatically. Every time you change the prompt or switch the model, run the set again. Now you have numbers, not opinions, when someone asks if the feature is ready.",
+      "image": "https://images.unsplash.com/photo-1748609422318-7301636fb625?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Trend 6: Forward-Deployed Engineers",
+      "description": "A forward-deployed engineer, or FDE, works directly with a customer's business and technology teams to get AI solutions running in the real world. The role was made popular by Palantir, and OpenAI, Anthropic and Amazon Web Services now hire for it. Gartner predicts that by 2028, more than 70 percent of AI technology and service providers will use FDEs, up from 10 percent today. It is part engineer, part consultant, and fully focused on results the client can see.",
+      "image": "https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Try This First: Practise Working Close to the Customer",
+      "description": "You do not need the job title to build FDE skills. Next time you work on a client project, ask to join one call with the people who will actually use the software. Learn their words, their daily process and what a good result looks like for them. Then show a small working demo within days instead of weeks. For developers in India's service companies and agencies, this mix of code, domain knowledge and clear communication is exactly what clients pay more for.",
+      "image": "https://images.unsplash.com/photo-1603195827187-459ab02554a0?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Bonus: Apps Built to Be Thrown Away",
+      "description": "At the same Kochi event, Gartner analyst Milind Govekar predicted that by 2029, 80 percent of new applications will be intentionally disposable, used for less than a year. His reason is that AI makes building apps so easy that employees will create temporary tools for short jobs. For developers, that means the lasting work moves to the platform underneath: security, data access, standards and the harness that keeps all those quick apps safe.",
+      "image": "https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What Indian Builders Are Saying",
+      "description": "Research that Figma shared at its Config India event in 2026, with more than 500 of its 1,800 respondents from India, adds the Indian view. As reported by Analytics India Magazine, 86 percent of Indian respondents expect to use more development tools in the next year. Across the study, about 61 percent said fixing poor-quality AI output takes significant time, and eight in ten said expertise is becoming more important. Speed is rising, and so is the need for quality control.",
+      "image": "https://images.unsplash.com/photo-1758691737124-05c5bffe46f0?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Which Skill Should You Learn First?",
+      "description": "You do not need all six at once. If you already use a coding agent every day, start with harness engineering and sandboxing, because they protect your work right away. If you build chatbots or AI features, start with evals. If you work with banks, hospitals or other regulated clients, learn local AI. If you enjoy meeting clients, grow toward the FDE path. Choose the one closest to your current job, so you can practise it at work, not only at home.",
+      "image": "https://images.unsplash.com/photo-1654931799020-ce7cf3f4a2c7?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "A Simple 30-Day Practice Plan",
+      "description": "Week one: write an AGENTS.md file for one of your projects and see how the agent's work changes. Week two: move your agent into a container with no secret keys and test that it stays inside. Week three: build a 20-question eval set for one AI feature and run it after every change. Week four: run a small model locally with Ollama and compare it with a cloud model. Spend 30 to 45 minutes a day, and write down what you learn.",
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Common Mistakes to Avoid",
+      "description": "The first mistake is trusting green checkmarks without reading the code an agent wrote. The second is giving an agent your production keys just to save five minutes. The third is calling an AI feature finished because it looked good in three demos. The fourth is chasing every new tool every week. Tools will keep changing in 2027, but the habits behind these trends, clear rules, safe boundaries and honest testing, will stay valuable for years.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Conclusion: Be the Engineer Who Steers the Agent",
+      "description": "The six trends share one message: AI writes more of the code, so engineers who set the rules, build safe spaces, measure quality and stay close to real users become more important, not less. India already has one of the largest developer communities in the world. Pick one skill from this list, practise it for 30 days, and you will walk into 2027 ready to lead the agents instead of competing with them.",
+      "image": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?auto=format&fit=crop&w=1260&q=80"
+    }
+  ]
+}
