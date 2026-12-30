@@ -1,0 +1,128 @@
+{
+  "title": "India's AI Year in Review 2026: What Was Promised and What Was Delivered",
+  "description": "India's AI year in review 2026: the $200 billion summit pledges, homegrown AI models, first chip plants and new rules, with what was actually delivered and what it means for you in 2027.",
+  "author": "Sulthanul Arief M",
+  "date": "2026-12-30",
+  "category": "Technology",
+  "images": [
+    "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1260&q=80",
+    "https://images.unsplash.com/photo-1582192730841-2a682d7375f9?auto=format&fit=crop&w=1260&q=80"
+  ],
+  "tags": [
+    "India's AI year in review 2026",
+    "India AI 2026",
+    "AI Impact Summit 2026",
+    "IndiaAI Mission",
+    "Indian AI models",
+    "Sarvam AI",
+    "India semiconductor 2026",
+    "AI investment India"
+  ],
+  "content": [
+    {
+      "subHeading": "Introduction: India's AI Year in Review 2026",
+      "description": "2026 was the year India stepped onto the world AI stage. It hosted a global summit, collected huge investment pledges, launched homegrown AI models and opened its first chip plants. But a promise and a result are not the same thing. In this India's AI year in review 2026, you will see what was promised, what was actually delivered, what is still waiting, and what it all means for you in 2027.",
+      "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "How to Read This Review",
+      "description": "Three simple rules guide this review. First, a pledge is a plan to spend money over many years, not money already spent. Second, a claim by a company or a minister is different from a fact checked by an independent source, so you will see who said what. Third, a model or plant that is announced is not the same as one that people actually use. Keep these rules in mind as you read.",
+      "image": "https://images.unsplash.com/photo-1586769852836-bc069f19e1b6?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The AI Impact Summit: India Hosts the World",
+      "description": "From 16 to 21 February 2026, India hosted the AI Impact Summit at Bharat Mandapam in New Delhi, the first summit in this global series held in the Global South. It ended with the New Delhi Declaration on AI Impact, a voluntary statement adopted by 88 countries and organisations at the close, according to Fortune, and 92 by the government's later count. Thirteen frontier AI developers also signed the New Delhi Frontier AI Impact Commitments.",
+      "image": "https://images.unsplash.com/photo-1582192730841-2a682d7375f9?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Promised: More Than $200 Billion",
+      "description": "During the summit, IT Minister Ashwini Vaishnaw said India expects more than $200 billion of AI and deep-tech investment over the next two years. A later government release put total commitments above $250 billion. The biggest pledges came from Indian groups: Reliance and Jio announced $110 billion over seven years, and Adani announced $100 billion for renewable-powered AI data centres by 2035, as reported by Fortune. These are long-term plans, not cheques already cashed.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Delivered: Projects That Broke Ground",
+      "description": "Some promises did turn into steel and concrete in 2026. On 28 April 2026, the foundation stone was laid for Google's $15 billion AI hub in Visakhapatnam, as reported by All India Radio and Business Today. In August 2026 Microsoft opened its new India South Central cloud region in Hyderabad, its fourth in India. Both are real progress, but a groundbreaking is the start of a project that will take years to finish.",
+      "image": "https://images.unsplash.com/photo-1786744026397-32dade526eaa?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Delivered: How Much Data Centre Capacity Was Added",
+      "description": "Independent numbers tell a slower story than the headlines. Property consultancy JLL reported in September 2026 that India had about 1.6 gigawatts of data centre capacity in June, but only 85 megawatts of new capacity was delivered in the first half of 2026, mainly in Mumbai and Chennai. Vacancy fell to a record low of 2.8 percent, so demand is strong. JLL forecasts 6 gigawatts by 2029, needing around $110 billion of investment.",
+      "image": "https://images.unsplash.com/photo-1584169417032-d34e8d805e8b?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "A Reality Check From Past Pledges",
+      "description": "Big pledges in India have often delivered less than announced. One analysis published by ZipNews during summit week noted that Vibrant Gujarat investment agreements from 2003 to 2019 turned into actual projects at a rate of only about 2.3 percent, according to state Assembly data. Its author estimated that $40 to 60 billion of the AI summit pledges might arrive within five years. That is still large money, but far less than the headline figure.",
+      "image": "https://images.unsplash.com/photo-1516382799247-87df95d790b7?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Government Money: Budget Versus Spending",
+      "description": "The government's own AI programme, the IndiaAI Mission, has a five-year budget of 10,372 crore rupees approved in March 2024. Budget papers in February 2026 showed that of the 2,000 crore rupees set aside for 2025-26, only about 800 crore was expected to be used, around 40 percent, as TICE News reported. The mission did make over 38,000 GPUs available at subsidised rates, but booking computer time is not the same as using it.",
+      "image": "https://images.unsplash.com/photo-1767424412548-1a1ac7f4b9bc?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Homegrown Models: The Promise",
+      "description": "Before 2026, most Indian AI apps were built by fine-tuning foreign models. The IndiaAI Mission set out to change that. It selected 12 organisations to build foundation models, meaning large AI models trained from scratch, and gave them subsidised GPUs. Their first results were shown at the February summit. Startups and university teams began training models designed for Indian languages, with names like Sarvam, BharatGen's Param2, Soket's EKA and Gnani's Inya.",
+      "image": "https://images.unsplash.com/photo-1758873269811-4e62e346b4b7?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Homegrown Models: The Scorecard",
+      "description": "On 20 December 2026, Analytics India Magazine published a scorecard that asked two questions: did the model ship, and did anyone outside the company use it? Its answer was that only one, Sarvam AI, reached real scale. Sarvam's users include about 2,500 Maharashtra government officials and Mahindra Finance, which made more than one crore voice calls with it. CoRover and Gnani.ai shipped smaller and voice models. Most others had limited use, and Krutrim left model building altogether.",
+      "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "How Good Are Indian Models Today?",
+      "description": "Honest testing matters more than launch-day claims. Independent tests by Artificial Analysis, reported by Business Today, found that Sarvam's 105-billion-parameter model trails leading global open models on general reasoning and makes things up more often. Analytics India Magazine noted it also trails on coding. Where Indian models do well is cost, Indian languages, regional scripts and voice transcription. So in 2026 they became useful tools for Indian voices, not yet a replacement for global leaders.",
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Chips: The First Made-in-India Chips",
+      "description": "Semiconductors moved from slides to factories in 2026. According to Business Today, Micron began commercial memory chip production at Sanand in Gujarat in February, Kaynes Semicon opened its plant there on 31 March and is exporting power modules, and CG Semi entered commercial production by mid-year. Tata's 27,000 crore rupee plant in Assam began pilot production in October. Note one detail: these plants assemble and test chips from wafers made abroad.",
+      "image": "https://images.unsplash.com/photo-1640955785023-1854685dae05?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Chips: The Target That Slipped",
+      "description": "The bigger goal, making the wafers themselves in India, is taking longer. Tata's 91,000 crore rupee fab at Dholera had aimed for production by the end of 2026. In July 2026 Bloomberg reported, as covered by Dataquest, that the fab will start mainly on an older 90-nanometre process instead of 28 nanometres, and the minister said commercial operations are now expected in mid-2028. The government also approved Semicon 2.0 in July, worth about 1.27 lakh crore rupees.",
+      "image": "https://images.unsplash.com/photo-1592659762303-90081d34b277?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Startup Funding: More Money, Fewer Deals",
+      "description": "Money for Indian AI startups nearly doubled, but it went to fewer companies. Data firm Tracxn reported that Indian AI startups raised $1.6 billion from January to September 2026, up from $822 million a year earlier. The number of funding rounds fell from 149 to 87, and the ten largest rounds took about 90 percent of the money. India's share was only 0.4 percent of the $383.5 billion raised by AI companies worldwide.",
+      "image": "https://images.unsplash.com/photo-1767424196045-030bbde122a4?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "New Rules: RBI's AI Guidance for Finance",
+      "description": "In December 2026 the Reserve Bank of India issued its final guidance on the responsible adoption of AI in the financial sector. It is voluntary, but it is likely to shape how the RBI reviews banks and fintechs. It asks for board oversight, a list of every AI system in use, checks on outside AI vendors, and testing and monitoring. For AI agents that act on their own, firms should limit what the agent can access and decide which actions need a human's approval.",
+      "image": "https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The Scorecard at a Glance",
+      "description": "Here is the year in one view. Delivered: a successful global summit, the first chip assembly plants, more subsidised GPUs, one Indian model used at real scale, and clear AI rules for finance. Partly delivered: data centres and cloud regions, which are growing but slower than the pledges suggest. Not yet delivered: most of the $200 billion, a chip fab that makes wafers, and homegrown models that match the best in the world.",
+      "image": "https://images.unsplash.com/photo-1626148749358-5b3b3f45b41a?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What It Means for Developers in 2027",
+      "description": "If you build software, test Indian models on your own tasks, especially Indian-language chat and voice, since some are released under open licences you can use for free. Compare their accuracy with global models before you switch. The scorecard showed that the hard part is serving millions of users cheaply, so skills in running models efficiently, voice pipelines and cost tracking will be valuable. If you work in fintech, read the RBI guidance now.",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What It Means for Students and Job Seekers",
+      "description": "AI growth in India is not only about coding jobs. Data centres need electrical, cooling and network technicians, and chip plants need people for assembly, testing and quality checks. In the first half of 2026 most new data centre capacity came up in Mumbai and Chennai, with big projects underway in Hyderabad and Visakhapatnam, and chip plants in Gujarat and Assam. If you study electrical, electronics or mechanical engineering, these sectors are worth watching in 2027.",
+      "image": "https://images.unsplash.com/photo-1589793463357-5fb813435467?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What It Means for Small Business Owners",
+      "description": "The clearest proven use of Indian AI in 2026 was voice in Indian languages, such as Mahindra Finance's crore-plus customer calls. If your customers prefer speaking Tamil, Hindi or another language over typing English, voice tools are worth testing in 2027. Before you sign up, ask the vendor where your customers' data is stored and whether it is used to train their models. Do not choose a tool because of a big announcement. Choose it because it works in a trial.",
+      "image": "https://images.unsplash.com/photo-1570944632944-50fa5f49e603?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "How to Read Big AI Announcements in 2027",
+      "description": "You will hear many more big numbers next year. Before you believe or forward one, ask four quick questions. Is this money already spent, or a plan over many years? Who said it: the company, a minister, or an independent source? Is the product live with real users, or only announced? Has anyone tested it against rivals? These questions take one minute and will help you separate real progress from headlines.",
+      "image": "https://images.unsplash.com/photo-1478796415026-3c85ee65975e?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Conclusion: Big Promises, Real First Steps",
+      "description": "India's AI year in review 2026 shows a country that took real first steps: a world summit, working chip plants, one homegrown model at scale and sensible rules. It also shows a large gap between headline pledges and money actually spent. The right response is neither hype nor cynicism. Watch what gets built, test what gets launched, and keep learning, so that you are ready for whatever 2027 delivers.",
+      "image": "https://images.unsplash.com/photo-1519817914152-22d216bb9170?auto=format&fit=crop&w=1260&q=80"
+    }
+  ]
+}
