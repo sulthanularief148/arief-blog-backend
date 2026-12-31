@@ -41,7 +41,7 @@
     },
     {
       "subHeading": "What Is Only Proposed, Not Law",
-      "description": "In January 2026, Business Standard reported that MeitY might cut the 18-month window to 12 months for some duties of Significant Data Fiduciaries, the large companies the government will name. The report also said cross-border transfer rules and one-year log keeping could start sooner. The ministry did not confirm it, and legal trackers checking the official Gazette in late 2026 found no amending notification. So 13 May 2027 is still the official date, but keep an eye out for any new notification.",
+      "description": "In January 2026, Business Standard reported that MeitY might cut the 18-month window to 12 months for some duties of Significant Data Fiduciaries, the large companies the government will name. The ministry did not confirm it. In October 2026, a Removal of Difficulties Order corrected two small wording slips in sections 9 and 10 of the Act, but it moved no dates. In December 2026, MeitY Secretary S. Krishnan said at a data privacy event in New Delhi that the May 2027 deadline remains unchanged, as reported by Indian Television and Adgully. So 13 May 2027 is the date to plan for.",
       "image": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?auto=format&fit=crop&w=1260&q=80"
     },
     {
@@ -96,12 +96,12 @@
     },
     {
       "subHeading": "For Developers: Security, Logs and a Breach Plan",
-      "description": "The Rules expect reasonable security safeguards, such as encryption, masking or tokenisation, access control, monitoring of who accesses data, and backups so you can recover. They also require keeping personal data, traffic data and processing logs for at least one year. Write a simple breach plan now: who decides, who informs users, and who reports to the Board within 72 hours. Remember that CERT-In's 2022 directions already ask for cyber incidents to be reported within six hours.",
+      "description": "The Rules expect reasonable security safeguards, such as encryption, masking or tokenisation, access control, monitoring of who accesses data, and backups so you can recover. Rule 8 also asks you to keep personal data, traffic data and processing logs for at least one year from each processing, for certain legal and state purposes, and then erase them unless another law needs them. Write a simple breach plan now: who decides, who informs users, and who reports to the Board within 72 hours. CERT-In's 2022 directions already ask for cyber incidents to be reported within six hours.",
       "image": "https://images.unsplash.com/photo-1759661990336-51bd4b951fea?auto=format&fit=crop&w=1260&q=80"
     },
     {
       "subHeading": "For Developers: Retention and Automatic Deletion",
-      "description": "Do not keep personal data forever. Once the purpose is over and no law requires you to keep it, erase it. The Rules set a clear clock for large platforms: e-commerce and social media platforms with 2 crore or more registered users in India, and online gaming platforms with 50 lakh or more, must erase a user's data after three years of inactivity, and warn the user at least 48 hours before. Even if your app is smaller, build an automatic deletion job and an inactive-account policy now.",
+      "description": "Do not keep personal data longer than you need. Once the purpose is over, erase it after that one-year minimum, unless another law requires you to keep it longer, such as tax records. The Rules set a clear clock for large platforms: e-commerce and social media platforms with 2 crore or more registered users in India, and online gaming platforms with 50 lakh or more, must erase a user's data after three years of inactivity, and warn the user at least 48 hours before. Even if your app is smaller, build an automatic deletion job now.",
       "image": "https://images.unsplash.com/photo-1616077168712-fc6c788db4af?auto=format&fit=crop&w=1260&q=80"
     },
     {
