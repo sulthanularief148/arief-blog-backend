@@ -1,0 +1,128 @@
+{
+  "title": "DPDP Act in 2027: Your New Data Rights and What Developers Must Do Before 13 May",
+  "description": "The DPDP Act in 2027 explained simply: what is in force now, what starts on 13 May 2027, the rights you get over your personal data, and the steps developers and small businesses should take.",
+  "author": "Sulthanul Arief M",
+  "date": "2026-12-31",
+  "category": "Technology",
+  "images": [
+    "https://images.unsplash.com/photo-1618060932014-4deda4932554?auto=format&fit=crop&w=1260&q=80",
+    "https://images.unsplash.com/photo-1770250959829-de36726e99c4?auto=format&fit=crop&w=1260&q=80"
+  ],
+  "tags": [
+    "DPDP Act in 2027",
+    "DPDP Rules 2025",
+    "DPDP compliance deadline",
+    "data privacy law India",
+    "Data Protection Board of India",
+    "consent manager",
+    "DPDP for developers",
+    "personal data rights India"
+  ],
+  "content": [
+    {
+      "subHeading": "Introduction: The DPDP Act in 2027 Is Almost Here",
+      "description": "India's Digital Personal Data Protection Act was passed in August 2023, and its Rules were notified on 13 November 2025 to come in step by step. The DPDP Act in 2027 matters because the biggest part, the duties companies must follow and the rights you get over your personal data, is scheduled to start on 13 May 2027. In this guide you will learn what is already in force, what starts next, how to use your new rights, and what developers, freelancers and small businesses should change in their apps and websites.",
+      "image": "https://images.unsplash.com/photo-1618060932014-4deda4932554?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "A Quick Note and Three Words to Know",
+      "description": "This post is general information in simple words, not legal advice. For your own business, read the official Act and Rules or speak to a lawyer. Three words will help you follow the law. A Data Principal is you, the person the data is about. A Data Fiduciary is the company or person that decides why and how your data is used. A Consent Manager is a registered company that helps you give, review and withdraw consent across many services from one place.",
+      "image": "https://images.unsplash.com/photo-1752697589000-869bab96777e?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "The Timeline: Three Dates to Remember",
+      "description": "The Rules come in three phases. On 13 November 2025, the definitions and the rules for setting up the Data Protection Board of India started. On 13 November 2026, one year later, the rule on registering Consent Managers started. On 13 May 2027, 18 months after the Rules were notified, the rest is scheduled to start: notices, consent, security, breach reporting, children's data, your rights, and the Board's power to inquire into complaints and impose penalties.",
+      "image": "https://images.unsplash.com/photo-1770250959829-de36726e99c4?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What Is Already in Force Today",
+      "description": "As of 31 December 2026, the first two phases have started. The Data Protection Board of India is set up in law as a fully digital office, and appeals against its decisions go to the Telecom Disputes Settlement and Appellate Tribunal (TDSAT). On 13 November 2026, MeitY opened online registration for Consent Managers. Only companies incorporated in India, with a net worth of at least 2 crore rupees, can apply. Most duties for apps and websites are not enforceable yet, so the next few months are your preparation window.",
+      "image": "https://images.unsplash.com/photo-1767972159871-b9f5d320be2b?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "What Is Only Proposed, Not Law",
+      "description": "In January 2026, Business Standard reported that MeitY might cut the 18-month window to 12 months for some duties of Significant Data Fiduciaries, the large companies the government will name. The report also said cross-border transfer rules and one-year log keeping could start sooner. The ministry did not confirm it, and legal trackers checking the official Gazette in late 2026 found no amending notification. So 13 May 2027 is still the official date, but keep an eye out for any new notification.",
+      "image": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Your Right to a Clear Notice in Your Language",
+      "description": "From 13 May 2027, a company asking for your consent must first give you a notice that stands on its own and is easy to understand. It must list the personal data it wants and the specific purpose for each, and explain how you can withdraw consent, use your rights and complain to the Board. You can choose to read the notice in English or in any of the 22 languages in the Eighth Schedule of the Constitution, such as Tamil, Hindi, Malayalam or Bengali.",
+      "image": "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Your Right to Say No and Take Consent Back",
+      "description": "Under the Act, consent must be free, specific, informed, unconditional and given by a clear action, such as ticking a box yourself. You can withdraw it at any time, and the law says withdrawing must be about as easy as giving it. If you agreed with one tap, you should not need five screens and an email to say no. After you withdraw, the company must stop using your data for that purpose. Some uses do not need consent at all, such as medical emergencies and certain government services.",
+      "image": "https://images.unsplash.com/photo-1762340275855-ae8f4c2c144e?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Your Right to See, Correct and Erase Your Data",
+      "description": "You can ask a company for a summary of the personal data it holds about you, how it is being used, and which other companies it shared that data with. You can also ask it to correct, complete, update or erase your data. Erasure has limits, because a company can keep data where another law requires it, for example tax or banking records. The government's official explainer says such requests must be answered within a maximum of 90 days.",
+      "image": "https://images.unsplash.com/photo-1677155699495-bca80823ba03?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Your Right to Complain and to Nominate Someone",
+      "description": "Every company must show contact details for privacy questions, such as a grievance officer or a Data Protection Officer. If something goes wrong, complain to the company first, because the Act says you must use its grievance process before going to the Data Protection Board. If you are still not satisfied, you can complain to the Board online, and appeals go to TDSAT. You can also nominate a trusted person to use your rights if you die or are unable to act yourself.",
+      "image": "https://images.unsplash.com/photo-1752697589029-0fd0ce96a395?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Children Under 18: Parents Decide",
+      "description": "Under the Act, a child is anyone who has not turned 18, which is stricter than in many countries. Before using a child's personal data, a company must get verifiable consent from a parent or lawful guardian. The Act also bans tracking, behavioural monitoring and targeted advertising aimed at children. The Rules allow some exceptions, for example for healthcare, education and safety. If your child uses gaming, learning or social apps, expect more parent checks after 13 May 2027.",
+      "image": "https://images.unsplash.com/photo-1752652011627-27196f365c62?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "If Your Data Leaks: The Breach Rules",
+      "description": "From 13 May 2027, if a company suffers a personal data breach, it must tell each affected person without delay. The message should explain in plain language what happened, the likely impact on you, what the company is doing about it, what you can do to protect yourself, and who to contact for help. The company must also inform the Data Protection Board, and send it a detailed report within 72 hours of learning about the breach, unless the Board allows more time.",
+      "image": "https://images.unsplash.com/photo-1555529902-5261145633bf?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Your Duties Under the Law",
+      "description": "The law gives you duties as well as rights. You must not pretend to be someone else when giving personal data, hide important facts when applying for official documents, or file false or frivolous complaints. When you ask for a correction or erasure, the information you give must be genuine. Breaking these duties can lead to a penalty of up to 10,000 rupees. So use your rights honestly, keep proof of what you send, and complain when there is a real problem.",
+      "image": "https://images.unsplash.com/photo-1505415055475-143e29dd0b6a?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "How to Use Your Rights in 2027: A Simple Plan",
+      "description": "Start in January. First, list the apps you use most for money, health, shopping and social media. Second, open each app's privacy page and find its grievance or privacy contact. Third, switch off permissions you do not need, like contacts, microphone or location. Fourth, after 13 May 2027, send a written request for a summary of your data to one or two apps you care about most. Fifth, save screenshots and dates, so you have proof if you ever need to complain.",
+      "image": "https://images.unsplash.com/photo-1783099779469-5b02ae272c09?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "For Developers: Start With a Data Map",
+      "description": "If you build apps or websites, begin with a data map. Write down every piece of personal data you collect, such as name, phone number, email, location or ID details. Next to each, note why you collect it, where it is stored, who can access it, and which outside services receive it, like analytics, payment, SMS or AI tools. Then remove the fields you do not really need. The less personal data you hold, the less you have to protect, explain and delete later.",
+      "image": "https://images.unsplash.com/photo-1662638600476-d563fffbb072?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "For Developers: Build Clear Notice and Consent Screens",
+      "description": "Replace the long, copied privacy policy and the pre-ticked box with a short notice shown before you collect data. List the data and the purpose in plain words, offer the notice in the user's language, and ask for a clear yes. Store a record of every consent with the time and the notice version, because the Act puts the burden on the company to prove that notice was given and consent was taken. Add a withdraw button that is as easy to find as the sign-up button.",
+      "image": "https://images.unsplash.com/photo-1555066931-bf19f8fd1085?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "For Developers: Security, Logs and a Breach Plan",
+      "description": "The Rules expect reasonable security safeguards, such as encryption, masking or tokenisation, access control, monitoring of who accesses data, and backups so you can recover. They also require keeping personal data, traffic data and processing logs for at least one year. Write a simple breach plan now: who decides, who informs users, and who reports to the Board within 72 hours. Remember that CERT-In's 2022 directions already ask for cyber incidents to be reported within six hours.",
+      "image": "https://images.unsplash.com/photo-1759661990336-51bd4b951fea?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "For Developers: Retention and Automatic Deletion",
+      "description": "Do not keep personal data forever. Once the purpose is over and no law requires you to keep it, erase it. The Rules set a clear clock for large platforms: e-commerce and social media platforms with 2 crore or more registered users in India, and online gaming platforms with 50 lakh or more, must erase a user's data after three years of inactivity, and warn the user at least 48 hours before. Even if your app is smaller, build an automatic deletion job and an inactive-account policy now.",
+      "image": "https://images.unsplash.com/photo-1616077168712-fc6c788db4af?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "For Freelancers and Small Businesses",
+      "description": "If you build a website or app for a client, the client is usually the Data Fiduciary and you are the Data Processor, but you still shape how the system treats data. Add a notice page, consent records, a grievance contact and a deletion process to your project checklist. Put security and breach-reporting duties into your contracts with clients and vendors. The Act lets the government exempt some groups, such as startups, from certain duties by notification, so check for one before assuming you are excused.",
+      "image": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Penalties: What Is at Stake",
+      "description": "The penalties are written in the Act itself. Failing to take reasonable security safeguards can cost up to 250 crore rupees. Failing to report a breach to the Board or to users, or breaking the rules on children's data, can cost up to 200 crore rupees each. Significant Data Fiduciaries that miss their extra duties face up to 150 crore rupees, and any other breach of the Act or Rules can cost up to 50 crore rupees. The Board decides the amount based on how serious the breach was.",
+      "image": "https://images.unsplash.com/photo-1767972463877-b64ba4283cd0?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Common Mistakes to Avoid",
+      "description": "Many teams will make the same mistakes. Do not wait until May, because changing forms, databases and contracts takes months. Do not rely only on a copied privacy policy, because the law cares about what your app actually does. Do not hide the withdraw option or ask for every phone permission on the first screen. Do not collect children's data without a parent check. And do not forget old users: for consent taken before the law started, the Act asks you to send them a notice as soon as reasonably practicable.",
+      "image": "https://images.unsplash.com/photo-1503252947848-7338d3f92f31?auto=format&fit=crop&w=1260&q=80"
+    },
+    {
+      "subHeading": "Conclusion: Get Ready for the DPDP Act in 2027",
+      "description": "The DPDP Act in 2027 changes how India treats personal data. As a user, you will be able to ask what is held about you, correct it, withdraw consent and complain. As a builder, you have about four and a half months to map your data, fix your consent screens, plan for breaches and set up deletion. Watch for any official change to the dates, start this week with one small step, and by 13 May you will be ready instead of rushing.",
+      "image": "https://images.unsplash.com/photo-1592744254966-58c65cfd2e69?auto=format&fit=crop&w=1260&q=80"
+    }
+  ]
+}
